@@ -1,16 +1,14 @@
-# SAATHI — A Voice That Stays. A Network That Responds.
+# SAATHI - A Voice That Stays. A Network That Responds.
 
-A competition prototype demonstrating a discreet, multilingual women's safety support experience.
+A multilingual women's safety support prototype.
 
-## Run with Docker Compose
+## Run the project
 
 Requirements: Docker Desktop with Docker Compose.
 
-From this folder, run:
+Run:
 
-```bash
-docker compose up --build
-```
+    docker compose up --build
 
 Open:
 - Frontend: http://localhost:5173
@@ -18,26 +16,24 @@ Open:
 
 Stop:
 
-```bash
-docker compose down
-```
+    docker compose down
 
-## Demo flow
+## Demo features
 
-1. Choose a language.
-2. Open Guardian Call and start the voice-support demonstration.
-3. Try Silent Mode to use touch controls instead of speaking.
-4. Try the discreet code-phrase demonstration.
-5. Preview trusted-contact and consent-based location-sharing controls.
-6. Use the 112 / 181 emergency access buttons.
+1. Language selection.
+2. Guardian Call voice-support demonstration.
+3. Silent Mode.
+4. Discreet code-phrase demonstration.
+5. Trusted-contact and location-sharing controls.
+6. Emergency access buttons for 112 and 181.
 
-## Prototype limitations — please read
+## Prototype limitations
 
-- Emergency alerts and contact notifications are simulated in this prototype. No message is sent to a contact or emergency service.
-- Location is requested only after the user presses the location-sharing control. The coordinates are displayed locally and are not transmitted.
-- Voice uses browser speech capabilities where supported. Availability and language quality depend on the browser/device.
-- Secret phrase detection is a user-triggered demonstration; the app does not listen continuously in the background.
-- 112 and 181 buttons open the device's phone handler where supported. The prototype does not dispatch emergency services.
-- No real account system, persistent contact database, smartwatch integration, or production security review is included.
+- Emergency alerts and contact notifications are simulated. No message is actually sent.
+- Location coordinates are displayed locally and are not transmitted.
+- Voice availability depends on browser and device support.
+- Secret phrase detection is user-triggered, not continuous background listening.
+- Emergency buttons open the device's phone handler where supported. No emergency service is dispatched.
+- This prototype does not include a real account system or persistent contact database.
 
-SAATHI is a prototype and does not replace emergency responders, medical care, legal support, or official helplines.
+SAATHI does not replace emergency responders, medical care, legal support, or official helplines.
