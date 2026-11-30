@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+
+# Local backups and generated files
+frontend/src/App_backup.tsx
+frontend/src/App_before_guardian_fix.tsx
+*.tsbuildinfo
